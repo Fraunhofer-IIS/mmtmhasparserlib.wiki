@@ -1,6 +1,8 @@
 # Introduction
 **mmtmhasparserlib** is a library for parsing MPEG-H Audio Stream (MHAS) packets. Please visit [www.mpegh.com][mpegh] to learn more about MPEG-H Audio.
 
+For an overview of the complete MPEG-H Audio receiver ecosystem, see the [MPEG-H Audio Wiki](https://github.com/Fraunhofer-IIS/mpeg-h-audio/wiki).
+
 # Supported architectures
 
 mmtmhasparserlib is built and tested using the following architectures and toolchains:
